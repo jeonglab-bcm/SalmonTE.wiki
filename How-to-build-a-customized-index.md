@@ -15,7 +15,7 @@ If you decide to download the FASTA file, then follow steps below (Please refer 
 
 ![](https://github.com/hyunhwaj/SalmonTE/blob/master/misc/salmonte_add_reference_figures.png?raw=true)
 
-Note. You also have to create your account of RepBase. Please visit [This link](http://www.girinst.org/accountservices/register.php) to have the account.
+**Note**: You also have to create your account of RepBase. Please visit [This link](http://www.girinst.org/accountservices/register.php) to have the account.
 
 ##### Create a FASTA file
 
@@ -31,4 +31,17 @@ Like the above example, the first word must be a name of the sequence, and anoth
 
 Please report us if you succeed to generate it, and we can help you if you have any problem or question regarding it.
 
-#### 2. 
+#### 2. Running `index` mode
+
+With the FASTA file, then run below command-line to generate the index
+
+```
+./SalmonTE.py index --input_fasta=/Users/hwan/Downloads/dr.fa --ref_name=dr --te_only
+```
+
+Here is an explanation for each parameter
+* `--input_fasta` - Should be a path of the FASTA file
+* `--ref_name` - It will be the abbreviation of the reference, and use the name you put here as the value of the `--ref_name` parameter in `quant` mode.
+* `--te_only` - This index will be built with `Transposable Elements` if the option is enabled, otherwise all of the repeat sequences in the FASTA file will be considered to be in the reference index.
+
+**Note**: If you want to customize the annotation of classes/clades, then please edit `clades_extended.csv` in `reference` folder.
