@@ -2,6 +2,22 @@ From version 0.3, `SalmonTE` supports build a customized index! If you want to b
 
 #### 1. Download or generate the **reference FASTA file.**
 
-The reference FASTA file is mandatory to build the index. You can download it from [RepBase]() or create it by yourself. 
+The reference FASTA file of repeat elements is mandatory to build the index. You can download it from [RepBase](www.girinst.org/repbase/update/browse.php) or create it by yourself.
 
-![](https://github.com/hyunhwaj/SalmonTE/blob/master/misc/salmonte_add_reference_figures.jpg)
+##### Download from RepBase
+
+If you decide to download the FASTA file, then follow steps below (Please refer below figure):
+
+1. Select `Repeat class` based on your interest.
+1. Set the `Output format` as `FASTA`
+1. Select `Include elements`
+1. Select your species from `Taxon`.
+
+![](https://github.com/hyunhwaj/SalmonTE/blob/master/misc/salmonte_add_reference_figures.png?raw=true)
+
+Note. You also have to create your account of RepBase. Please visit [This link](http://www.girinst.org/accountservices/register.php) to have the account.
+
+##### Create a FASTA file
+
+A user reports us that FASTA file of repeat sequences for some species is not available to download in RepBase, but without the reference FASTA files, you are not able to use `SalmonTE`. We have not tried to create it, but we believe that it will be helpful to see [a link](http://www.repeatmasker.org/RepeatModeler/) to create the file. Please report us if you succeed to generate it, and we can help you if you have any problem or question regarding it.
+
