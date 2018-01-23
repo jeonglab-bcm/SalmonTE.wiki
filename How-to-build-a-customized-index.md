@@ -19,5 +19,16 @@ Note. You also have to create your account of RepBase. Please visit [This link](
 
 ##### Create a FASTA file
 
-A user reports us that FASTA file of repeat sequences for some species is not available to download in RepBase, but without the reference FASTA files, you are not able to use `SalmonTE`. We have not tried to create it, but we believe that it will be helpful to see [a link](http://www.repeatmasker.org/RepeatModeler/) to create the file. Please report us if you succeed to generate it, and we can help you if you have any problem or question regarding it.
+A user reports us that FASTA file of repeat sequences for some species is not available to download in RepBase, but without the reference FASTA files, you are not able to use `SalmonTE`. We have not tried to create it, but we believe that it will be helpful to see [a link](http://www.repeatmasker.org/RepeatModeler/) to create the file. Once you create the file then the name of each sequence in the file must be like below:
 
+```
+>B1	SINE1/7SL
+gccgggcatggtggcgcacgcctttaatcccagcacttgggaggcagaggcaggcggatttctgagttcg
+aggccagcctggtctacanagtgagttccaggacagccagggctacacagagaaaccctgtctcg
+```
+
+Like the above example, the first word must be a name of the sequence, and another word must be an element from the hierarchy of classes in [Censor](http://www.girinst.org/censor/index.php). We only accepted an element which is annotated in the database. You can see the list of the classes from [this link](www.girinst.org/censor/help.html).
+
+Please report us if you succeed to generate it, and we can help you if you have any problem or question regarding it.
+
+#### 2. 
