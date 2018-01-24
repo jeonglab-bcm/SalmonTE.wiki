@@ -12,6 +12,8 @@ If you decide to download the FASTA file, then follow steps below (Please refer 
 1. Set the `Output format` as `FASTA`
 1. Select `Include elements`
 1. Select your species from `Taxon`.
+1. Click the `Download` button on the line starts with **Your species only**
+ * Note: Click another `Download` button if you are willing to add ancestral repeats.
 
 ![](https://github.com/hyunhwaj/SalmonTE/blob/master/misc/salmonte_add_reference_figures.png?raw=true)
 
