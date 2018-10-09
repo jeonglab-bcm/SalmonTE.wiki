@@ -29,6 +29,8 @@ gccgggcatggtggcgcacgcctttaatcccagcacttgggaggcagaggcaggcggatttctgagttcg
 aggccagcctggtctacanagtgagttccaggacagccagggctacacagagaaaccctgtctcg
 ```
 
+Please be aware there is a tab character (white-space) between `B1` and `SINE1/7SL`. In other words, the repeat name and the class name in the line has to be separated by the tab character.  
+
 Like the above example, the first word must be a name of the sequence, and another word must be an element from the hierarchy of classes in [Censor](http://www.girinst.org/censor/index.php). We only accepted an element which is annotated in the database. You can see the list of the classes from [this link](www.girinst.org/censor/help.html).
 
 Please report us if you succeed to generate it, and we can help you if you have any problem or question regarding it.
